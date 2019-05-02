@@ -35,9 +35,9 @@ self.view.entry_b_listener = self.entry_b_modified
 
 This is the piece of code that bind the view's listener callbacks to the controllers member functions. The full path of a user interactions is so:
 1. The user changes a UI element, causing a `StringVar` to update its callback on the view.
-2. The callback on the view fires entry\_\*\_listener callback, which has been linked the controllers methods.
+2. The callback on the view fires the `entry_*_listener` callback, which has been linked the controllers methods.
 3. The controllers methods parse the updated value, and pass it to the model.
 4. The controller calls `show_calculations()` and the model is used to calculate the sums and differences between its values
-5. The view is notified of these changes, and updates the `StringVar`s corresponding to the output boxes.
+5. The view updates the `StringVar`s corresponding to the output boxes.
 
 It's quite a path, but it makes sure that each component only has one job, and that each can be repurposed. This general format can be applied to an enumerable number of projects, and staying within its bounds make for safe, predictable software.
