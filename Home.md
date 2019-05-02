@@ -9,4 +9,3 @@ Exploring the example:
 * [The Model](wiki/The-Model)
 * [The View](wiki/The-View)
 * [The Controller](wiki/The-Controller)
-* [Conclusion](wiki/Conclusion)
