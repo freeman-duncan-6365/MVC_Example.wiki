@@ -9,4 +9,4 @@ The View is what the user actually interacts with in an MVC application. It cont
 ## The Controller
 The controller is the glue between the Model and the View. The controller will update the model when information is received from the user, and will update the view when the model changes. Usually this operation is compound - the user will change a value on the model which causes other values to update and redraw the interface.
 
-Next: [Your first Tkinter app](wiki/The-Model)
+Next: [The Model](wiki/The-Model)
