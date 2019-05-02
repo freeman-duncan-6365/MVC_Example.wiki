@@ -4,6 +4,7 @@ This wiki contains a few articles related to developing an MVC application like 
 Getting started:
 * [Your first Tkinter app](wiki/Your-first-Tkinter-app)
 * [What is MVC?](wiki/What-is-MVC?)
+
 Exploring the example:
 * [The Model](wiki/The-Model)
 * [The View](wiki/The-Model)
