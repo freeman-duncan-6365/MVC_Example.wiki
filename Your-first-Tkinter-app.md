@@ -36,4 +36,4 @@ The callback represents an event fired by the button. When the button is pushed,
 
 `button.pack()`: You may have noticed that unless you include this line, the button does not appear on the screen. Why? The button has not been told where to appear yet. `.pack()` is a method on all Tkinter widgets that allows you to organize your UI. In the trivial case, this button will simply be placed on the screen. There are other methods of organization, most notably `.grid()`. I'd recommend playing with each to get a feel for them.
 
-Next: [What is MVC?](wiki/What-is-MVC\?)
+Next: [What is MVC?](wiki/What-is-MVC)
