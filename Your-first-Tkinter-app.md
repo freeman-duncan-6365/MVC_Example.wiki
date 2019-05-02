@@ -35,3 +35,5 @@ The new information here lies in lines 7 and 8.
 The callback represents an event fired by the button. When the button is pushed, the function that we supplied to it earlier will be called. That's really all an event is - a function pointer.
 
 `button.pack()`: You may have noticed that unless you include this line, the button does not appear on the screen. Why? The button has not been told where to appear yet. `.pack()` is a method on all Tkinter widgets that allows you to organize your UI. In the trivial case, this button will simply be placed on the screen. There are other methods of organization, most notably `.grid()`. I'd recommend playing with each to get a feel for them.
+
+Next: [What is MVC?]
