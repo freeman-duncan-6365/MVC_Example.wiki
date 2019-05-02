@@ -8,7 +8,7 @@ Before we go any further, I'd like to point out that this documentation is rathe
 ## The basics
 In order to begin using tkinter, all you need to do is import its module. Here we'll go ahead and import everything from the library, because I'm lazy. Next, we'll create what's called the root window. This object contains a description of the window that Tkinter knows how to draw on. The method 'mainloop' on the the root window will block until our application is closed, and will handle dispatch of events that are fired by the user. More on that later. Running this code should bring up an empty window. If it does not, there might be something wrong with your installation.
 
-```
+```python
 from tkinter import *
 root = Tk()
 root.mainloop()
@@ -16,7 +16,7 @@ root.mainloop()
 
 ## A button and an event
 The following program will create a window, add a button to it, and add a button that says 'Push me' and print 'Hewwo' when pushed.  
-```
+```python
 from tkinter import *
 
 def hello():
