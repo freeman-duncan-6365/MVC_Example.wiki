@@ -17,4 +17,4 @@ return "%i %i" % (self.number_a, self.number_b)
 
 The model is mostly self-explanatory, but it is important to note that there is no UI code in our model. We should not have to reference the tkinter module here, and we don't.
 
-Next: [The View]
+Next: [The View](wiki/The-View)
